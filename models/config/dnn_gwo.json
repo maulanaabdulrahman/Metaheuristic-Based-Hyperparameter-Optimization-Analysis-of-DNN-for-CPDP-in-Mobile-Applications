@@ -1,0 +1,9 @@
+{
+    "learning_rate": 0.0024615610645351772,
+    "batch_size": 16,
+    "n_hidden_unit_1": 107,
+    "n_hidden_unit_2": 112,
+    "n_hidden_unit_3": 125,
+    "dropout": 0.1,
+    "mean_auc": 0.7212358848679096
+}
